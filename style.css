@@ -1,0 +1,17 @@
+body {background-color: aqua;
+} 
+h1 {text-align: center;
+color: blue;font-size: 400%;
+border-width: 7%;
+border-style: double;
+margin-left: 50%;
+padding-right: 10%;
+
+}
+#ima1 {margin-left: 46%;
+border-color: black; 
+border-width: 7px;
+border-style: double;
+}
+h2 {text-align: center;
+}
